@@ -1,0 +1,54 @@
+============================================================
+   MESS / CAFETERIA FEEDBACK REPORT
+   Generated on: 2026-11-26 19:05
+============================================================
+Total reviews : 160
+Overall average: 3.56 / 5
+Dates covered : 2026-10-19 to 2026-11-22
+
+--- TOP 3 DISHES ---
+1. Maggi                  4.60  (10 reviews)
+2. Paneer Butter Masala   4.30  (10 reviews)
+3. Samosa                 4.30  (10 reviews)
+
+--- BOTTOM 3 DISHES ---
+1. Bhindi Fry             2.00  (10 reviews)
+2. Dal Fry                2.80  (10 reviews)
+3. Kadhi Chawal           2.90  (10 reviews)
+
+--- MEAL-WISE AVERAGE ---
+Breakfast  3.77  ###############  (40)
+Lunch      3.28  #############  (50)
+Snacks     4.07  ################  (30)
+Dinner     3.30  #############  (40)
+
+--- WEEKLY TREND (all meals) ---
+2026-W43  3.66  ###############  (32)
+2026-W44  3.59  ##############  (32)
+2026-W45  3.47  ##############  (32)
+2026-W46  3.56  ##############  (32)
+2026-W47  3.50  ##############  (32)
+Trend: STABLE (-0.16)
+
+--- TOP COMPLAINTS (ratings 3 or below) ---
+'oily': 9 mentions
+'bland': 7 mentions
+'cold': 5 mentions
+'salty': 3 mentions
+'stale': 1 mentions
+
+--- SUGGESTIONS & ALERTS ---
+* KEEP & PROMOTE: Maggi (avg 4.60/5 from 10 reviews).
+* KEEP & PROMOTE: Paneer Butter Masala (avg 4.30/5 from 10 reviews).
+* KEEP & PROMOTE: Samosa (avg 4.30/5 from 10 reviews).
+* IMPROVE: Mixed Veg (avg 3.40/5 from 10 reviews).
+* IMPROVE: Veg Sandwich (avg 3.30/5 from 10 reviews). Most common complaint: 'cold' -> serve food hot / improve food holding temperature.
+* IMPROVE: Roti Sabzi (avg 3.00/5 from 10 reviews).
+* IMPROVE: Kadhi Chawal (avg 2.90/5 from 10 reviews). Most common complaint: 'salty' -> reduce salt and standardise the recipe.
+* IMPROVE: Dal Fry (avg 2.80/5 from 10 reviews). Most common complaint: 'bland' -> improve seasoning and spices.
+* REVISIT / REMOVE: Bhindi Fry (avg 2.00/5 from 10 reviews). Most common complaint: 'oily' -> reduce the amount of oil used in cooking.
+* ALERT: Kadhi Chawal is getting worse (recent avg 2.60 vs earlier 3.20).
+* ALERT: Poha is getting worse (recent avg 3.40 vs earlier 4.00).
+* ALERT: Idli Sambar is getting worse (recent avg 3.40 vs earlier 4.00).
+* FOCUS AREA: Lunch has the lowest meal average (3.28/5).
+============================================================

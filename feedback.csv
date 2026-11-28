@@ -1,0 +1,161 @@
+date,meal,dish,rating,comment
+2026-10-19,Dinner,Kadhi Chawal,3,Fine
+2026-10-19,Dinner,Roti Sabzi,3,
+2026-10-19,Lunch,Bhindi Fry,1,Food was cold
+2026-10-20,Dinner,Chole Bhature,3,Okay
+2026-10-20,Dinner,Egg Curry,3,Fine
+2026-10-20,Dinner,Egg Curry,5,Nice portion
+2026-10-20,Lunch,Dal Fry,3,Nothing special
+2026-10-20,Lunch,Paneer Butter Masala,4,Loved it
+2026-10-20,Lunch,Rajma Chawal,3,Okay
+2026-10-21,Dinner,Roti Sabzi,3,Nothing special
+2026-10-21,Snacks,Maggi,5,
+2026-10-21,Snacks,Maggi,5,Loved it
+2026-10-21,Snacks,Veg Sandwich,3,Food was cold
+2026-10-22,Breakfast,Aloo Paratha,4,Really good
+2026-10-22,Dinner,Kadhi Chawal,3,"Bland, no taste"
+2026-10-22,Lunch,Bhindi Fry,2,Too oily
+2026-10-22,Lunch,Mixed Veg,3,Average taste
+2026-10-23,Breakfast,Bread Omelette,3,Too oily
+2026-10-23,Breakfast,Bread Omelette,4,Nice portion
+2026-10-23,Breakfast,Poha,5,Good taste
+2026-10-24,Breakfast,Idli Sambar,5,Nice portion
+2026-10-24,Breakfast,Poha,4,Yummy
+2026-10-24,Lunch,Dal Fry,3,Quite bland
+2026-10-24,Lunch,Mixed Veg,3,Fine
+2026-10-24,Lunch,Paneer Butter Masala,5,Yummy
+2026-10-24,Lunch,Rajma Chawal,4,
+2026-10-24,Snacks,Veg Sandwich,3,Fine
+2026-10-25,Breakfast,Aloo Paratha,4,Yummy
+2026-10-25,Breakfast,Idli Sambar,4,Nice portion
+2026-10-25,Dinner,Chole Bhature,4,Fresh and hot
+2026-10-25,Snacks,Samosa,5,
+2026-10-25,Snacks,Samosa,5,Nice portion
+2026-10-26,Breakfast,Idli Sambar,3,
+2026-10-26,Breakfast,Poha,4,Good taste
+2026-10-26,Breakfast,Poha,5,Fresh and hot
+2026-10-27,Dinner,Kadhi Chawal,3,Okay
+2026-10-27,Lunch,Bhindi Fry,2,Oily and heavy
+2026-10-27,Lunch,Paneer Butter Masala,4,
+2026-10-27,Lunch,Rajma Chawal,4,Loved it
+2026-10-27,Snacks,Maggi,4,Tasty
+2026-10-27,Snacks,Maggi,5,Loved it
+2026-10-28,Breakfast,Idli Sambar,4,Tasty
+2026-10-28,Dinner,Roti Sabzi,3,Nothing special
+2026-10-29,Dinner,Egg Curry,4,Really good
+2026-10-29,Dinner,Kadhi Chawal,4,
+2026-10-29,Lunch,Bhindi Fry,2,Oily and heavy
+2026-10-29,Lunch,Mixed Veg,4,
+2026-10-29,Lunch,Mixed Veg,4,Tasty
+2026-10-29,Lunch,Rajma Chawal,3,
+2026-10-29,Snacks,Veg Sandwich,3,"Stale, not fresh"
+2026-10-30,Breakfast,Aloo Paratha,4,Loved it
+2026-10-30,Dinner,Chole Bhature,4,Nice portion
+2026-10-30,Dinner,Roti Sabzi,3,Nothing special
+2026-10-30,Lunch,Paneer Butter Masala,4,Nice portion
+2026-10-30,Snacks,Samosa,3,Okay
+2026-10-30,Snacks,Veg Sandwich,3,Average taste
+2026-10-31,Breakfast,Aloo Paratha,5,Good taste
+2026-10-31,Breakfast,Bread Omelette,4,
+2026-10-31,Dinner,Chole Bhature,3,
+2026-10-31,Dinner,Egg Curry,2,Very salty today
+2026-10-31,Lunch,Dal Fry,2,"Bland, no taste"
+2026-11-01,Breakfast,Bread Omelette,5,
+2026-11-01,Lunch,Dal Fry,3,Quite bland
+2026-11-01,Snacks,Samosa,5,Fresh and hot
+2026-11-02,Breakfast,Bread Omelette,3,Okay
+2026-11-02,Breakfast,Idli Sambar,4,Fresh and hot
+2026-11-02,Breakfast,Poha,2,Cold and hard
+2026-11-02,Snacks,Samosa,4,Yummy
+2026-11-03,Breakfast,Aloo Paratha,4,
+2026-11-03,Breakfast,Bread Omelette,4,Tasty
+2026-11-03,Dinner,Egg Curry,4,Fresh and hot
+2026-11-03,Lunch,Bhindi Fry,1,Too oily
+2026-11-03,Lunch,Mixed Veg,3,Fine
+2026-11-03,Lunch,Rajma Chawal,3,Quite bland
+2026-11-03,Snacks,Maggi,5,Tasty
+2026-11-03,Snacks,Veg Sandwich,2,Food was cold
+2026-11-04,Breakfast,Idli Sambar,3,Nothing special
+2026-11-04,Dinner,Kadhi Chawal,3,Okay
+2026-11-04,Lunch,Dal Fry,4,Tasty
+2026-11-04,Lunch,Rajma Chawal,4,Tasty
+2026-11-04,Snacks,Maggi,4,Really good
+2026-11-04,Snacks,Samosa,4,Yummy
+2026-11-05,Breakfast,Aloo Paratha,4,Loved it
+2026-11-05,Dinner,Egg Curry,4,Nice portion
+2026-11-05,Dinner,Roti Sabzi,3,Fine
+2026-11-05,Lunch,Mixed Veg,4,Loved it
+2026-11-06,Breakfast,Poha,4,Really good
+2026-11-06,Dinner,Chole Bhature,4,Yummy
+2026-11-06,Lunch,Dal Fry,3,Average taste
+2026-11-06,Lunch,Paneer Butter Masala,4,Nice portion
+2026-11-06,Snacks,Veg Sandwich,3,Fine
+2026-11-07,Dinner,Kadhi Chawal,3,Fine
+2026-11-07,Lunch,Bhindi Fry,3,
+2026-11-08,Dinner,Chole Bhature,4,Nice portion
+2026-11-08,Dinner,Roti Sabzi,3,Average taste
+2026-11-08,Lunch,Paneer Butter Masala,4,Yummy
+2026-11-09,Breakfast,Aloo Paratha,3,Fine
+2026-11-09,Breakfast,Bread Omelette,3,Very oily today
+2026-11-09,Breakfast,Bread Omelette,4,Really good
+2026-11-09,Breakfast,Poha,3,Average taste
+2026-11-09,Dinner,Egg Curry,3,Okay
+2026-11-09,Dinner,Roti Sabzi,3,Average taste
+2026-11-09,Lunch,Rajma Chawal,5,Nice portion
+2026-11-09,Snacks,Samosa,4,Loved it
+2026-11-10,Dinner,Egg Curry,5,
+2026-11-10,Lunch,Paneer Butter Masala,4,Really good
+2026-11-10,Snacks,Maggi,5,Tasty
+2026-11-11,Breakfast,Idli Sambar,3,Average taste
+2026-11-11,Breakfast,Poha,4,Good taste
+2026-11-11,Lunch,Dal Fry,3,Fine
+2026-11-11,Lunch,Mixed Veg,3,Nothing special
+2026-11-11,Lunch,Mixed Veg,3,Okay
+2026-11-11,Lunch,Rajma Chawal,4,
+2026-11-12,Dinner,Roti Sabzi,3,Average taste
+2026-11-12,Snacks,Maggi,5,Loved it
+2026-11-13,Lunch,Paneer Butter Masala,5,Good taste
+2026-11-13,Snacks,Samosa,5,Loved it
+2026-11-14,Breakfast,Aloo Paratha,5,Fresh and hot
+2026-11-14,Dinner,Chole Bhature,3,
+2026-11-14,Dinner,Chole Bhature,3,Fine
+2026-11-14,Dinner,Kadhi Chawal,2,Too salty
+2026-11-14,Dinner,Kadhi Chawal,3,Nothing special
+2026-11-14,Lunch,Bhindi Fry,3,Nothing special
+2026-11-14,Snacks,Veg Sandwich,3,Okay
+2026-11-15,Breakfast,Idli Sambar,3,Nothing special
+2026-11-15,Lunch,Bhindi Fry,2,Too oily
+2026-11-15,Lunch,Dal Fry,2,Quite bland
+2026-11-15,Snacks,Veg Sandwich,5,Tasty
+2026-11-16,Breakfast,Poha,3,Nothing special
+2026-11-16,Dinner,Chole Bhature,4,Nice portion
+2026-11-16,Dinner,Roti Sabzi,3,Average taste
+2026-11-16,Lunch,Mixed Veg,3,
+2026-11-16,Lunch,Mixed Veg,4,Loved it
+2026-11-17,Breakfast,Poha,3,Served cold
+2026-11-17,Snacks,Maggi,4,Nice portion
+2026-11-17,Snacks,Samosa,4,Really good
+2026-11-18,Breakfast,Bread Omelette,3,
+2026-11-18,Dinner,Egg Curry,4,Fresh and hot
+2026-11-18,Lunch,Bhindi Fry,2,Very oily today
+2026-11-19,Breakfast,Aloo Paratha,4,Tasty
+2026-11-19,Dinner,Chole Bhature,4,Nice portion
+2026-11-19,Dinner,Kadhi Chawal,3,Fine
+2026-11-19,Lunch,Dal Fry,2,"Bland, no taste"
+2026-11-19,Lunch,Rajma Chawal,5,
+2026-11-20,Breakfast,Bread Omelette,3,Nothing special
+2026-11-20,Dinner,Kadhi Chawal,2,Too salty
+2026-11-20,Lunch,Bhindi Fry,2,Oily and heavy
+2026-11-20,Snacks,Maggi,4,
+2026-11-20,Snacks,Veg Sandwich,4,Loved it
+2026-11-21,Breakfast,Idli Sambar,4,Fresh and hot
+2026-11-21,Lunch,Dal Fry,3,Nothing special
+2026-11-21,Snacks,Samosa,4,Tasty
+2026-11-22,Breakfast,Aloo Paratha,4,Loved it
+2026-11-22,Breakfast,Idli Sambar,4,Loved it
+2026-11-22,Dinner,Egg Curry,3,Fine
+2026-11-22,Dinner,Roti Sabzi,3,Average taste
+2026-11-22,Lunch,Paneer Butter Masala,4,
+2026-11-22,Lunch,Paneer Butter Masala,5,
+2026-11-22,Lunch,Rajma Chawal,4,Really good
+2026-11-22,Snacks,Veg Sandwich,4,Loved it
